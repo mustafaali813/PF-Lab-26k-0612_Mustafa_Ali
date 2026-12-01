@@ -1,0 +1,7 @@
+Total Votes cast to A: 4
+Total Votes cast to B: 4
+Total Votes Cast to C: 2
+Total Invalid Votes: 24
+Total Valid Votes: 10
+Total Highest votes: 0
+Election is tie!!!
